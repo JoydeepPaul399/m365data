@@ -1,0 +1,6 @@
+difference between standard and admin
+
+windows ask permissions before performing admin actions
+password reset disk
+file encryption certificate
+roaming profile vs local profile
